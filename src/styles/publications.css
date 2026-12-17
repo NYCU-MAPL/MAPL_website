@@ -330,6 +330,20 @@
   font-weight: 600;
 }
 
+.publication-card__award {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin: 0;
+  color: var(--color-award);
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+
+.publication-card__award svg {
+  flex: none;
+}
+
 .publication-card__summary {
   padding: var(--space-3) var(--space-4);
   color: var(--color-ink-muted);

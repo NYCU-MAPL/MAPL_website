@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { FileText, FlaskConical, Image as ImageIcon, ZoomIn } from "@lucide/vue"
+import { Award, FileText, FlaskConical, Image as ImageIcon, ZoomIn } from "@lucide/vue"
 import { computed, ref } from "vue"
 
 import { authorWebsite } from "../../features/publications/authors.ts"
@@ -90,6 +90,10 @@ const abstractPanelId = `publication-${props.publication.id}-abstract-panel`
       </p>
       <p class="publication-card__venue">
         {{ publication.venue }}
+      </p>
+      <p v-if="publication.award" class="publication-card__award">
+        <Award :size="16" aria-hidden="true" />
+        <span>{{ publication.award }}</span>
       </p>
       <nav
         v-if="actions.length > 0 || publication.summary"

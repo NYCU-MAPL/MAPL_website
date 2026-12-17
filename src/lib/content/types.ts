@@ -119,6 +119,7 @@ export type Publication = {
   readonly title: string
   readonly authors: readonly string[]
   readonly venue: string
+  readonly award?: string
   readonly year: number
   readonly month?: number
   readonly summary?: string

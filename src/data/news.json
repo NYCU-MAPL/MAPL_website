@@ -1,5 +1,27 @@
 [
   {
+    "id": "nicer-vcip-2026-best-paper-award",
+    "date": "2026-12",
+    "title": "NICER wins the VCIP 2026 Best Paper Award",
+    "category": "awards",
+    "publicationIds": [
+      "nicer-perceptual-quality-adaptation-2026"
+    ],
+    "summary": "“NICER: Neural Image Codecs with Randomness for Perceptual Quality Adaptation” received the Best Paper Award at IEEE Visual Communications and Image Processing (VCIP) 2026. Congratulations to Huu-Tai Phung, Chun-Hung Wu, Yen-Kuan Ho, Yu-Hsiang Lin, Tzu-Hsiang Chou, Leandro Weber Tavares, Guilherme Ribeiro Corrêa, and Wen-Hsiao Peng.",
+    "highlights": [
+      "NICER",
+      "VCIP 2026",
+      "Best Paper Award"
+    ],
+    "resources": [
+      {
+        "label": "Publication",
+        "url": "/publications"
+      }
+    ],
+    "featured": true
+  },
+  {
     "id": "vcip-2026-papers-accepted",
     "date": "2026-10",
     "title": "Two MAPL papers accepted to VCIP 2026",

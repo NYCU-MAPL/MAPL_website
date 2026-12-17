@@ -17,7 +17,7 @@ import type { Publication, PublicationLinks, PublicationTopic, PublicationType }
 
 const PUBLICATION_KEYS = [
   "id", "title", "authors", "venue", "year", "summary", "topic", "type",
-  "month", "featured", "image", "links",
+  "month", "featured", "image", "links", "award",
 ] as const
 
 const parseTopic = (object: JsonObject, context: ParseContext): PublicationTopic => {
@@ -95,12 +95,14 @@ export const parsePublications = (input: unknown, source: string): readonly Publ
     }
     const links = "links" in object ? parseLinks(object["links"], context) : undefined
     const summary = optionalString(object, "summary", context)
+    const award = optionalString(object, "award", context)
     const image = "image" in object ? parseImage(object["image"], context) : undefined
     return {
       id: parseId(object, context),
       title: requiredString(object, "title", context),
       authors: parseAuthors(object, context),
       venue: requiredString(object, "venue", context),
+      ...(award === undefined ? {} : { award }),
       year,
       ...(month === undefined ? {} : { month }),
       ...(summary === undefined ? {} : { summary }),
